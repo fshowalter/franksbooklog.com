@@ -6,5 +6,6 @@
     "src/components/nav-drawer/navDrawer.ts"
   ],
   "project": ["**/*"],
-  "stylelint": true
+  "stylelint": true,
+  "eslint": true
 }
