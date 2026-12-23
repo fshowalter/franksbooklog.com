@@ -5,6 +5,5 @@
     "src/components/pagefind-search/pagefind-search.ts",
     "src/components/nav-drawer/navDrawer.ts"
   ],
-  "project": ["**/*"],
-  "ignoreDependencies": ["babel-plugin-react-compiler"]
+  "project": ["**/*"]
 }
