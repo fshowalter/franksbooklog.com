@@ -5,5 +5,6 @@
     "src/components/pagefind-search/pagefind-search.ts",
     "src/components/nav-drawer/navDrawer.ts"
   ],
-  "project": ["**/*"]
+  "project": ["**/*"],
+  "stylelint": true
 }
