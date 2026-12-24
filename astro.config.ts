@@ -2,7 +2,6 @@ import react from "@astrojs/react";
 import sitemap from "@astrojs/sitemap";
 import pagefind from "@fshowalter/astro-pagefind";
 import tailwindcss from "@tailwindcss/vite";
-import compressor from "astro-compressor";
 import { defineConfig } from "astro/config";
 
 // https://astro.build/config
@@ -27,7 +26,6 @@ export default defineConfig({
       filter: (page) => page !== "https://www.franksbooklog.com/gone/",
     }),
     pagefind(),
-    compressor(),
   ],
   site: "https://www.franksbooklog.com",
   trailingSlash: "always",
