@@ -1,8 +1,12 @@
 import type { LoaderContext } from "astro/loaders";
 
+import {
+  renderExcerpt,
+  renderHtml,
+  renderPlainText,
+} from "@fshowalter/markdown-utils";
 import { z } from "astro/zod";
 import { defineCollection, reference } from "astro:content";
-import { renderExcerpt, renderHtml, renderPlainText } from "markdown-utils";
 import path from "node:path";
 
 import { GRADE_VALUES, GRADES, gradeToValue } from "~/utils/grades";
