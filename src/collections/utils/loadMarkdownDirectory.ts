@@ -1,6 +1,6 @@
 import type { LoaderContext } from "astro/loaders";
 
-import { parseFrontmatter } from "markdown-utils";
+import { parseFrontmatter } from "@fshowalter/markdown-utils";
 import { promises as fs } from "node:fs";
 import path from "node:path";
 
