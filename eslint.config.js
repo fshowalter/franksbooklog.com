@@ -1,10 +1,10 @@
-import { defineConfig } from "@fshowalter/eslint-config";
-import frankAstroAndTailwind from "@fshowalter/eslint-config-astro-and-tailwind";
+import frankAstro from "@fshowalter/eslint-config-astro";
 import frankReact from "@fshowalter/eslint-config-react";
+import { defineConfig } from "@fshowalter/eslint-config-typed";
 import frankVitest from "@fshowalter/eslint-config-vitest";
 
 export default defineConfig(
-  frankAstroAndTailwind({ tsconfigRootDir: import.meta.dirname }),
+  frankAstro({ tsconfigRootDir: import.meta.dirname }),
   frankReact(),
   frankVitest(),
 );
