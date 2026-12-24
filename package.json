@@ -31,13 +31,13 @@
     "@takumi-rs/helpers": "2.23.2",
     "astro": "7.5.2",
     "astro-compressor": "2.0.2",
-    "pagefind": "1.6.0",
     "react": "19.3.1",
     "react-dom": "19.3.1",
     "sharp": "0.35.6",
     "tailwindcss": "4.3.5"
   },
   "devDependencies": {
+    "@fshowalter/astro-pagefind": "1.0.0",
     "@fshowalter/eslint-config-astro": "4.0.0",
     "@fshowalter/eslint-config-react": "4.0.0",
     "@fshowalter/eslint-config-vitest": "4.0.0",
@@ -58,7 +58,6 @@
     "oxc-transform-react": "0.163.0",
     "prettier": "3.10.3",
     "prettier-plugin-astro": "1.1.2",
-    "sirv": "3.0.2",
     "stylelint": "18.2.0",
     "typescript": "6.0.3",
     "vitest": "5.1.2"
