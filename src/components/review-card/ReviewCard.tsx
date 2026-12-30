@@ -169,7 +169,18 @@ export function ReviewCard({
             {value.titleYear} | {value.kind}
           </div>
           <div>
-            <Grade className="py-1" height={24} value={value.grade} />
+            {value.grade == "Abandoned" ? (
+              <div
+                className={`
+                  my-1 inline-block rounded-sm bg-abandoned px-2 py-1 font-sans
+                  text-xxs font-bold tracking-wide text-white uppercase
+                `}
+              >
+                Abandoned
+              </div>
+            ) : (
+              <Grade className="py-1" height={24} value={value.grade} />
+            )}
           </div>
           <div
             className={`

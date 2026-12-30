@@ -315,6 +315,7 @@ function ReviewOpenGraphImage({
           <div
             style={{
               backgroundColor: "#c02b30",
+              borderRadius: "4px",
               color: "white",
               fontFamily: "Inter",
               fontSize: "14px",

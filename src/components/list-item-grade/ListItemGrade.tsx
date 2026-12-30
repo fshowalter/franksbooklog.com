@@ -10,7 +10,7 @@ export function ListItemGrade({
   return grade === "Abandoned" ? (
     <div
       className={`
-        rounded-sm bg-abandoned px-2 py-1 font-sans text-xxs font-bold
+        rounded-sm bg-abandoned px-2 py-1 font-sans text-[10px] font-bold
         tracking-prose text-inverse uppercase
       `}
     >
