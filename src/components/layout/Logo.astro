@@ -1,9 +1,10 @@
 ---
 type Props = {
   dropShadow?: boolean;
+  fadeScrim?: boolean;
 };
 
-const { dropShadow = false } = Astro.props;
+const { dropShadow = false, fadeScrim = false } = Astro.props;
 ---
 
 <div
@@ -19,6 +20,7 @@ const { dropShadow = false } = Astro.props;
         after:bg-[rgba(0,0,0,.5)] after:blur-3xl
         has-[a:hover]:text-shadow-none
       `,
+    fadeScrim && `mast-pinned:after:mast-scrim-fade`,
   ]}
 >
   <div

@@ -59,7 +59,7 @@ const metaDescription = `My ${stats.year} reading stats. Includes my most-read a
 >
   <div class="flex flex-col items-center bg-subtle">
     <StatsNavigation
-      class="z-above mb-12 w-full"
+      class="mb-12 w-full"
       currentYear={stats.year}
       linkFunc={(year: string) => {
         return year === "all" ? "/readings/stats/" : `/readings/stats/${year}/`;
