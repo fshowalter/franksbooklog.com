@@ -132,8 +132,8 @@ export function ReviewCard({
           {value.date && (
             <div
               className={`
-                mb-1 font-sans text-xs/4 font-normal tracking-wider text-subtle
-                uppercase
+                mb-1 font-sans text-[10px]/5 font-normal tracking-wider
+                text-subtle uppercase
                 laptop:tracking-wide
               `}
             >
@@ -163,7 +163,7 @@ export function ReviewCard({
           )}
           <div
             className={`
-              font-sans text-sm/4 font-normal tracking-prose text-subtle
+              font-sans text-xs/4 font-normal tracking-prose text-subtle
             `}
           >
             {value.titleYear} | {value.kind}

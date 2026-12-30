@@ -272,8 +272,8 @@ function ReviewOpenGraphImage({
         <div
           style={{
             color: "#c29d52",
-            fontFamily: "Assistant",
-            fontSize: "18px",
+            fontFamily: "Inter",
+            fontSize: "16px",
             fontWeight: 700,
             marginBottom: "12px",
             textShadow: "1px 1px 2px black",
@@ -316,8 +316,9 @@ function ReviewOpenGraphImage({
             style={{
               backgroundColor: "#c02b30",
               color: "white",
-              fontFamily: "Assistant",
-              fontWeight: 600,
+              fontFamily: "Inter",
+              fontSize: "14px",
+              fontWeight: 700,
               marginTop: "36px",
               padding: "8px",
               textTransform: "uppercase",

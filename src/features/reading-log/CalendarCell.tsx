@@ -54,7 +54,7 @@ export function CalendarCell({
       >
         <span
           className={`
-            mr-2 font-sans text-xs font-light text-subtle uppercase
+            mr-2 font-sans text-xxs font-normal text-subtle uppercase
             tablet-landscape:hidden
           `}
         >
@@ -101,7 +101,8 @@ export function CalendarCell({
                   <ListItemAuthors values={reading.authors} />
                   <div
                     className={`
-                      font-sans text-xs/4 font-normal tracking-prose text-subtle
+                      font-sans text-xxs/4 font-normal tracking-prose
+                      text-subtle
                     `}
                   >
                     {reading.edition}
@@ -120,7 +121,7 @@ export function CalendarCell({
                           value={parseProgress(reading.progress)}
                         />
                       </div>
-                      <span className="pl-4 font-sans text-xs text-subtle">
+                      <span className="pl-4 font-sans text-xxs text-subtle">
                         {reading.progress}
                       </span>
                     </div>

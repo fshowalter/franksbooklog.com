@@ -143,10 +143,10 @@ export function CheckboxListField({
                   type="checkbox"
                   value={option.value}
                 />
-                <span className="flex-1 text-base text-default">
+                <span className="flex-1 text-sm text-muted">
                   {option.label}
                 </span>
-                <span className="text-base text-subtle tabular-nums">
+                <span className="text-sm text-subtle tabular-nums">
                   ({option.count})
                 </span>
               </label>
@@ -160,7 +160,7 @@ export function CheckboxListField({
             <>
               <button
                 aria-expanded={showAll}
-                className={`mt-2 font-sans text-sm text-accent underline`}
+                className={`mt-2 font-sans text-xs text-accent underline`}
                 onClick={handleShowMore}
                 type="button"
               >
@@ -168,7 +168,7 @@ export function CheckboxListField({
                 Show more
               </button>
               {hasSelections && (
-                <span aria-hidden="true" className="mt-2 text-sm text-subtle">
+                <span aria-hidden="true" className="mt-2 text-xs text-subtle">
                   |
                 </span>
               )}
@@ -177,7 +177,7 @@ export function CheckboxListField({
           {hasSelections && (
             <button
               aria-label={`Clear all ${label} selections`}
-              className={`mt-2 font-sans text-sm text-accent underline`}
+              className={`mt-2 font-sans text-xs text-accent underline`}
               onClick={handleClear}
               type="button"
             >

@@ -66,7 +66,7 @@ export function MonthNavigationHeader({
             aria-disabled={false}
             aria-label={`Navigate to previous month: ${prevMonthName}`}
             className={`
-              -mb-1 transform-gpu cursor-pointer pb-1 font-sans text-[13px]
+              -mb-1 transform-gpu cursor-pointer pb-1 font-sans text-xs
               font-bold text-accent transition-transform
               after:absolute after:bottom-0 after:left-0 after:h-px after:w-full
               after:origin-bottom-right after:scale-x-0 after:bg-accent
@@ -98,7 +98,7 @@ export function MonthNavigationHeader({
             aria-disabled={false}
             aria-label={`Navigate to next month: ${nextMonthName}`}
             className={`
-              -mb-1 transform-gpu cursor-pointer pb-1 font-sans text-[13px]
+              -mb-1 transform-gpu cursor-pointer pb-1 font-sans text-xs
               font-bold text-accent transition-transform
               after:absolute after:bottom-0 after:left-0 after:h-px after:w-full
               after:origin-bottom-left after:scale-x-0 after:bg-accent

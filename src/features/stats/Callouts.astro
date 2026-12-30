@@ -23,7 +23,9 @@ const { stats } = Astro.props;
       `}
     >
       <div class="text-[2rem]/8">{stat.value.toLocaleString()}</div>{" "}
-      <div class="font-sans text-sm/6 text-subtle">{stat.label}</div>
+      <div class="font-sans text-xs/6 font-normal tracking-prose text-subtle">
+        {stat.label}
+      </div>
     </div>
   ))}
 </div>

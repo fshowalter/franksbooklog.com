@@ -23,7 +23,7 @@ export function LabelText({
   return (
     <Component
       className={`
-        inline-block h-6 text-left font-sans text-xs leading-none font-semibold
+        inline-block h-6 text-left font-sans text-xxs leading-none font-semibold
         tracking-wide text-subtle uppercase
       `}
       htmlFor={htmlFor}

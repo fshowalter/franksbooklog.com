@@ -94,8 +94,8 @@ function AuthorTitlesOpenGraphImage({
           <div
             style={{
               color: "#c29d52",
-              fontFamily: "Assistant",
-              fontSize: "20px",
+              fontFamily: "Inter",
+              fontSize: "18px",
               fontWeight: 700,
               marginBottom: "8px",
               textShadow: "1px 1px 2px black",

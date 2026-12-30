@@ -45,7 +45,7 @@ const moreReviews = await getEntries(reviewedTitle.moreReviews);
       <nav class={`transform-gpu pb-2 transition-transform`}>
         <a
           class={`
-            relative inline-block pb-1 font-sans text-xs tracking-wider
+            relative inline-block pb-1 font-sans text-xxs tracking-wider
             text-accent uppercase transition-all
             after:absolute after:bottom-0 after:left-0 after:h-px after:w-full
             after:origin-center after:scale-x-0 after:bg-(--color-accent)
@@ -112,7 +112,7 @@ const moreReviews = await getEntries(reviewedTitle.moreReviews);
         {review.grade == "Abandoned" ? (
           <div
             class={`
-              bg-abandoned px-2 py-1 font-sans text-sm font-medium tracking-wide
+              bg-abandoned px-2 py-1 font-sans text-xs font-medium tracking-wide
               text-white uppercase
             `}
           >
@@ -124,7 +124,7 @@ const moreReviews = await getEntries(reviewedTitle.moreReviews);
       </div>
       <div
         class={`
-          mt-5 mb-4 text-center font-sans text-sm tracking-wide text-subtle
+          mt-5 mb-4 text-center font-sans text-xs tracking-wide text-subtle
           uppercase
           tablet:mb-6
         `}
@@ -134,7 +134,7 @@ const moreReviews = await getEntries(reviewedTitle.moreReviews);
       <ReviewCover coverSlug={review.slug} />
       <div
         class={`
-          relative mt-4 bg-default px-[1ch] font-sans text-xs tracking-wide
+          relative mt-4 bg-default px-[1ch] font-sans text-xxs tracking-wide
           text-subtle uppercase
           after:absolute after:top-1/2 after:left-[-11%] after:z-behind
           after:w-[122%] after:border-t after:border-subtle
@@ -156,12 +156,11 @@ const moreReviews = await getEntries(reviewedTitle.moreReviews);
           first-letter:leading-[.8] first-letter:text-default
           tablet:text-xl/8
           tablet:first-letter:pr-3
-          desktop:first-letter:text-[64px]
           [&>p:first-child]:first-letter:float-left
           [&>p:first-child]:first-letter:mt-[6px]
           [&>p:first-child]:first-letter:pr-2
           [&>p:first-child]:first-letter:font-sans
-          [&>p:first-child]:first-letter:text-[56px]
+          [&>p:first-child]:first-letter:text-[60px]
           [&>p:first-child]:first-letter:font-bold
         `}
         set:html={await linkReviewedTitles(review.html)}

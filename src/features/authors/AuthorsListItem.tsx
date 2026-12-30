@@ -21,8 +21,8 @@ export function AuthorsListItem({
         <AuthorName name={value.sortName} slug={value.slug} />
         <div
           className={`
-            mt-[6px] font-sans text-[13px] font-normal tracking-prose
-            text-nowrap text-subtle
+            mt-[6px] font-sans text-xs font-normal tracking-prose text-nowrap
+            text-subtle
           `}
         >
           {value.reviewCount} {value.reviewCount > 1 ? "Reviews" : "Review"}

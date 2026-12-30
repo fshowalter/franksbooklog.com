@@ -30,7 +30,7 @@ export function AppliedFiltersSection({
                 aria-label={`Remove ${displayText} filter`}
                 className="
                   inline-flex items-center gap-2 rounded-sm border
-                  border-default bg-canvas px-3 py-1.5 font-sans text-sm
+                  border-default bg-canvas px-3 py-1.5 font-sans text-xs
                   text-default transition-colors
                   hover:border-accent hover:bg-accent
                   focus:border-accent focus:bg-accent focus:outline-none
@@ -47,7 +47,7 @@ export function AppliedFiltersSection({
         </div>
 
         <button
-          className="font-sans text-sm text-accent underline"
+          className="font-sans text-xs text-accent underline"
           onClick={onClearAll}
           type="button"
         >

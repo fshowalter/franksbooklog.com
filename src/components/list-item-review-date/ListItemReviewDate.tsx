@@ -4,7 +4,7 @@ export function ListItemReviewDate({
   displayDate: string;
 }): React.JSX.Element {
   return (
-    <div className={`font-sans text-[13px]/4 tracking-prose text-subtle`}>
+    <div className={`font-sans text-xxs/4 tracking-prose text-subtle`}>
       {displayDate}
     </div>
   );

@@ -77,7 +77,7 @@ function WeekdayHeader({ value }: { value: string }): React.JSX.Element {
     <th
       className={`
         border-separate border border-default px-2 py-3 text-center font-sans
-        text-sm font-normal tracking-wide text-subtle uppercase
+        text-xs font-normal tracking-wide text-subtle uppercase
       `}
     >
       {value}
