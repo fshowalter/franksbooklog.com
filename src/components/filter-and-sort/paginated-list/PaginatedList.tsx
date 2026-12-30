@@ -26,7 +26,7 @@ export function PaginatedList({
           <button
             className={`
               mx-auto w-full max-w-button bg-canvas py-5 text-center font-sans
-              text-xs font-semibold tracking-wide uppercase shadow-all
+              text-xxs font-semibold tracking-wide uppercase shadow-all
               hover:bg-footer hover:text-inverse
             `}
             onClick={(): void => dispatch(createShowMoreAction())}

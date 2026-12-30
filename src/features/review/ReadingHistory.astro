@@ -42,7 +42,7 @@ readings.sort((a, b) => b.id.localeCompare(a.id));
         return (
           <li
             class={`
-              mb-1 flex flex-col bg-subtle px-container font-sans
+              mb-1 flex flex-col bg-subtle px-container font-sans text-sm
               tablet:px-6
             `}
           >
@@ -101,7 +101,7 @@ readings.sort((a, b) => b.id.localeCompare(a.id));
                 >
                   <summary
                     class={`
-                      cursor-pointer rounded-sm py-1 font-sans text-sm
+                      cursor-pointer rounded-sm py-1 font-sans text-xs
                       tracking-prose text-subtle
                     `}
                   >
@@ -140,14 +140,14 @@ readings.sort((a, b) => b.id.localeCompare(a.id));
                           <div
                             class={`
                               col-span-2 col-start-2 row-start-2 grid
-                              grid-cols-subgrid font-sans text-sm tracking-prose
+                              grid-cols-subgrid font-sans text-xs tracking-prose
                             `}
                           >
                             <div>{entryDate}</div>
                             <div
                               class={`
                                 col-start-3 self-center pb-1 text-right
-                                font-sans text-sm text-nowrap
+                                font-sans text-xs text-nowrap
                               `}
                             >
                               <div>{entry.progress}</div>
@@ -172,7 +172,7 @@ readings.sort((a, b) => b.id.localeCompare(a.id));
               {reading.readingNotesHtml && (
                 <div
                   class={`
-                    px-2 pb-6 text-sm font-light
+                    px-2 pb-6 text-xs font-light
                     tablet:mx-24 tablet:px-0
                   `}
                 >

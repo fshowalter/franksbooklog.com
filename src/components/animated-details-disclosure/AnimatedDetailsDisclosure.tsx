@@ -148,7 +148,7 @@ export function AnimatedDetailsDisclosure({
       <summary
         className={`
           flex cursor-pointer items-center justify-between py-6 font-sans
-          text-base font-semibold tracking-normal text-subtle
+          text-sm font-medium tracking-normal text-subtle
         `}
       >
         {/* Section title on left */}

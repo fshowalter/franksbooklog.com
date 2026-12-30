@@ -169,8 +169,8 @@ export function FilterAndSortContainer<T extends string, V>({
         <div
           className={`
             sticky top-(--mast-offset) z-[calc(var(--z-index-above)+2)]
-            scroll-mt-0 border-b border-default bg-default text-xs
-            tablet:col-span-full
+            min-h-[89px] scroll-mt-0 border-b border-default bg-default text-xs
+            tablet:col-span-full tablet:min-h-[97px]
           `}
         >
           <FilterAndSortToolbar
@@ -253,7 +253,7 @@ export function FilterAndSortContainer<T extends string, V>({
                 >
                   <h3
                     className={`
-                      mb-0 block font-sans text-base/10 font-bold tracking-wide
+                      mb-0 block font-sans text-sm/10 font-bold tracking-wide
                       text-subtle uppercase
                     `}
                   >
@@ -340,7 +340,7 @@ export function FilterAndSortContainer<T extends string, V>({
                               type="radio"
                               value={value}
                             />
-                            <span className="font-sans text-base text-default">
+                            <span className="font-sans text-sm text-default">
                               {label}
                             </span>
                           </label>
@@ -366,7 +366,7 @@ export function FilterAndSortContainer<T extends string, V>({
                     aria-label="Clear all filters"
                     className={`
                       flex items-center justify-center gap-x-4 rounded-sm
-                      bg-canvas px-4 py-3 font-sans text-xs text-nowrap
+                      bg-canvas px-4 py-3 font-sans text-xxs text-nowrap
                       uppercase transition-transform
                       ${
                         hasPendingFilters
@@ -390,7 +390,7 @@ export function FilterAndSortContainer<T extends string, V>({
                   <button
                     className={`
                       flex flex-1 transform-gpu items-center justify-center
-                      gap-x-4 rounded-sm bg-footer px-4 py-3 font-sans text-xs
+                      gap-x-4 rounded-sm bg-footer px-4 py-3 font-sans text-xxs
                       font-bold tracking-wide text-nowrap text-white uppercase
                       transition-transform
                       ${

@@ -132,8 +132,8 @@ export function ReviewCard({
           {value.date && (
             <div
               className={`
-                mb-1 font-sans text-xs/4 font-normal tracking-wider text-subtle
-                uppercase
+                mb-1 font-sans text-[10px]/5 font-normal tracking-wider
+                text-subtle uppercase
                 laptop:tracking-wide
               `}
             >
@@ -163,13 +163,24 @@ export function ReviewCard({
           )}
           <div
             className={`
-              font-sans text-sm/4 font-normal tracking-prose text-subtle
+              font-sans text-xs/4 font-normal tracking-prose text-subtle
             `}
           >
             {value.titleYear} | {value.kind}
           </div>
           <div>
-            <Grade className="py-1" height={24} value={value.grade} />
+            {value.grade == "Abandoned" ? (
+              <div
+                className={`
+                  my-1 inline-block rounded-sm bg-abandoned px-2 py-1 font-sans
+                  text-xxs font-bold tracking-wide text-white uppercase
+                `}
+              >
+                Abandoned
+              </div>
+            ) : (
+              <Grade className="py-1" height={24} value={value.grade} />
+            )}
           </div>
           <div
             className={`

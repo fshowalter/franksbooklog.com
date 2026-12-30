@@ -15,7 +15,7 @@ import SiteNav from "./SiteNav.astro";
         <a
           class={`
             mx-auto mb-8 w-full max-w-button transform-gpu rounded-md bg-subtle
-            py-5 text-center font-sans text-sm font-normal tracking-wide
+            py-5 text-center font-sans text-xs font-bold tracking-wide
             text-default uppercase transition-all
             hover:scale-105 hover:bg-default hover:text-default
             hover:drop-shadow-lg
@@ -35,13 +35,13 @@ import SiteNav from "./SiteNav.astro";
       >
         <div
           class={`
-            flex max-w-[640px] flex-col pb-12
+            flex max-w-160 flex-col pb-12
             tablet:pr-32
           `}
         >
           <div
             class={`
-              pt-10 font-sans font-normal text-subtle
+              pt-10 font-sans text-sm font-normal text-subtle
               [&_a]:underline [&_a]:transition-colors
               [&_a]:hover:text-accent
             `}
@@ -49,11 +49,10 @@ import SiteNav from "./SiteNav.astro";
             <p
               class={`
                 mb-6 text-pretty
-                first-letter:float-left first-letter:mt-[6px] first-letter:pr-1
+                first-letter:float-left first-letter:mt-1.5 first-letter:pr-1
                 first-letter:font-sans first-letter:text-[40px]
                 first-letter:leading-[.8] first-letter:font-bold
                 first-letter:text-default
-                desktop:first-letter:text-[64px]
               `}
             >
               Hi there, I&apos;m Frank, a husband and father old enough to have

@@ -45,10 +45,10 @@ export function FilterAndSortToolbar<T extends string>({
       `}
     >
       <span className={`text-nowrap`}>
-        <span className={`text-sm font-bold text-default`}>
+        <span className={`text-xs font-bold text-default`}>
           {totalCount.toLocaleString()}
         </span>
-        <span className="text-xs leading-none font-normal tracking-wide">
+        <span className="text-xxs leading-none font-normal tracking-wide">
           {" "}
           Results
         </span>
@@ -65,7 +65,7 @@ export function FilterAndSortToolbar<T extends string>({
       >
         <label
           className={`
-            flex items-baseline gap-x-4 text-xs font-bold tracking-wide
+            flex items-baseline gap-x-4 text-xxs font-bold tracking-wide
             text-subtle
           `}
         >
@@ -95,7 +95,7 @@ export function FilterAndSortToolbar<T extends string>({
         className={`
           col-start-4 row-start-1 flex transform-gpu cursor-pointer items-center
           justify-center gap-x-4 rounded-sm bg-canvas px-4 py-2 font-sans
-          text-xs font-bold text-nowrap text-muted uppercase shadow-all
+          text-xxs font-bold text-nowrap text-muted uppercase shadow-all
           transition-transform
           hover:scale-110 hover:drop-shadow-md
           tablet:col-start-5 tablet:w-20
@@ -128,7 +128,7 @@ function HeaderLink({
   return (
     <div
       className={`
-        flex items-start gap-x-4 bg-default px-4 font-sans text-[13px] font-bold
+        flex items-start gap-x-4 bg-default px-4 font-sans text-xs font-bold
         text-nowrap text-accent uppercase
       `}
     >

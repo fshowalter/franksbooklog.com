@@ -166,7 +166,7 @@ export function RangeSliderField<T extends number>({
           <div className="pt-1">
             <button
               aria-label={`Reset ${label} to full range`}
-              className={`font-sans text-sm text-accent underline`}
+              className={`font-sans text-xs text-accent underline`}
               onClick={handleClear}
               type="button"
             >
