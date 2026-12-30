@@ -1,5 +1,17 @@
 @import "tailwindcss" source("../");
 
+/*
+ * When the mast pins: the browser has scroll-driven animations, and the window
+ * isn't a phone held sideways, where the mast would cover too much.
+ */
+@custom-variant mast-pinned {
+  @supports (animation-timeline: view()) {
+    @media (orientation: portrait) or (height >= 500px) {
+      @slot;
+    }
+  }
+}
+
 @theme {
   --z-index-*: initial;
   --z-index-above: 1;
@@ -79,6 +91,9 @@
 
 @layer base {
   :root {
+    /* Space the pinned mast covers. Zero where the mast can't pin. */
+    --mast-offset: 0px;
+
     --image-filter: initial;
 
     --container-padding: 8%;
@@ -107,6 +122,22 @@
     --bg-default-alpha: 0.4;
 
     color-scheme: light dark;
+
+    @variant mast-pinned {
+      --mast-offset: 80px;
+
+      /* Keeps anchor targets out from under the pinned mast. */
+      scroll-padding-top: var(--mast-offset);
+      timeline-scope: --hero;
+
+      @media (width >= theme(--breakpoint-tablet)) {
+        --mast-offset: 96px;
+      }
+
+      @media (width >= theme(--breakpoint-laptop)) {
+        --mast-offset: 112px;
+      }
+    }
   }
 
   body {
@@ -222,6 +253,117 @@
     transparent
   );
   opacity: 0.33;
+}
+
+/*
+ * Exposes the hero's exit from the viewport to the mast, which isn't a
+ * descendant. The inset stops scroll-padding from offsetting the timeline.
+ */
+@utility hero-timeline {
+  view-timeline: --hero block;
+  view-timeline-inset: 0;
+}
+
+/*
+ * Fills in the pinned mast's background as the hero scrolls away. It's opaque by
+ * the time the hero's title would pass underneath. Only use these behind the
+ * mast-pinned variant.
+ *
+ * Don't use the animation shorthand here. The production minifier merges
+ * animation-timeline into it, which browsers reject.
+ */
+@utility mast-fill {
+  animation-fill-mode: both;
+  animation-name: mast-fill;
+  animation-range: exit-crossing 10% exit-crossing 50%;
+  animation-timeline: --hero;
+  animation-timing-function: linear;
+}
+
+/*
+ * Fills in the pinned mast's background on pages without a hero, over the first
+ * mast-height of scrolling.
+ */
+@utility mast-fill-page {
+  animation-fill-mode: both;
+  animation-name: mast-fill-page;
+  animation-range: 0 var(--mast-offset);
+  animation-timeline: scroll(root block);
+  animation-timing-function: linear;
+}
+
+@utility mast-scrim-fade {
+  animation-fill-mode: both;
+  animation-name: mast-scrim-fade;
+  animation-range: exit-crossing 10% exit-crossing 50%;
+  animation-timeline: --hero;
+  animation-timing-function: linear;
+}
+
+/*
+ * Fades in the logo on pages that hide it over the hero. It starts once the hero
+ * is entirely behind the mast, so the logo and the hero's title are never both
+ * on screen. Animating visibility keeps its link out of the tab order until then.
+ */
+@utility mast-logo-fade {
+  animation-fill-mode: both;
+  animation-name: mast-logo-fade;
+  animation-range: exit-crossing calc(100% - var(--mast-offset)) exit-crossing
+    100%;
+  animation-timeline: --hero;
+  animation-timing-function: linear;
+}
+
+@keyframes mast-fill {
+  from {
+    background-color: transparent;
+  }
+
+  to {
+    background-color: var(--background-color-footer);
+  }
+}
+
+/*
+ * Starts from the page's own background, so content never shows through. The text
+ * flips to white where dark and white contrast about equally with the fill.
+ */
+@keyframes mast-fill-page {
+  0% {
+    background-color: var(--background-color-default);
+    color: var(--color-default);
+  }
+
+  59.9% {
+    color: var(--color-default);
+  }
+
+  60% {
+    color: var(--color-white);
+  }
+
+  100% {
+    background-color: var(--background-color-footer);
+    color: var(--color-white);
+  }
+}
+
+@keyframes mast-logo-fade {
+  from {
+    opacity: 0;
+    visibility: hidden;
+  }
+
+  to {
+    opacity: 1;
+    visibility: visible;
+  }
+}
+
+@keyframes mast-scrim-fade {
+  to {
+    opacity: 0;
+  }
 }
 
 @utility safari-border-radius-fix {

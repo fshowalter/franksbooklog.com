@@ -168,8 +168,8 @@ export function FilterAndSortContainer<T extends string, V>({
       <div className={`group/list-with-filters mx-auto bg-subtle`}>
         <div
           className={`
-            sticky top-0 z-above scroll-mt-0 border-b border-default bg-default
-            text-xs
+            sticky top-(--mast-offset) z-[calc(var(--z-index-above)+2)]
+            scroll-mt-0 border-b border-default bg-default text-xs
             tablet:col-span-full
           `}
         >
