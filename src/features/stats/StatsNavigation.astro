@@ -9,7 +9,12 @@ type Props = {
 const { class: className, currentYear, linkFunc, years } = Astro.props;
 ---
 
-<nav class:list={[`bg-footer`, className]}>
+<nav
+  class:list={[
+    `sticky top-0 z-[calc(var(--z-index-above)+2)] bg-footer`,
+    className,
+  ]}
+>
   <ul
     class={`
       mx-auto flex scrollbar-hidden max-w-(--breakpoint-desktop) snap-x
